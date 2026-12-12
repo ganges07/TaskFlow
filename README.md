@@ -184,7 +184,7 @@ The suggestions and changes were reviewed against the actual project. The detail
 
 ### TaskFlow Dashboard
 
-![TaskFlow Dashboard](screenshots/dashboard.png)
+![TaskFlow Dashboard](dashboard.png)
 
 ## Author
 
