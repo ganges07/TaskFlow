@@ -182,13 +182,9 @@ The suggestions and changes were reviewed against the actual project. The detail
 
 ## Screenshots
 
-Add application screenshots to the `screenshots/` directory and include them here.
+### TaskFlow Dashboard
 
-Example:
-
-```markdown
 ![TaskFlow Dashboard](screenshots/dashboard.png)
-```
 
 ## Author
 
